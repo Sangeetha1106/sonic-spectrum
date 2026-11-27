@@ -1,0 +1,291 @@
+/* ===== Industries Page – Sonic Spectrum ===== */
+
+.section-light {
+  background: #f5f7fb;
+}
+
+/* ===== 2. Industries Introduction ===== */
+.ind-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 3.75rem;
+  align-items: center;
+}
+
+.ind-intro-content h2 {
+  margin-top: 0.7rem;
+}
+
+.ind-intro-content p {
+  font-size: 1.06rem;
+  color: var(--text);
+  line-height: 1.78;
+  margin-bottom: 1.4rem;
+}
+
+.ind-intro-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ind-tag {
+  padding: 0.48rem 0.95rem;
+  border-radius: 6px;
+  background: var(--sky);
+  border: 1px solid rgba(8, 185, 229, 0.3);
+  color: var(--navy);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.ind-intro-media {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  aspect-ratio: 16 / 10;
+  background: var(--navy);
+}
+
+.ind-intro-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.ind-intro-media:hover img {
+  transform: scale(1.03);
+}
+
+/* ===== 3. Industry Solutions (6 Image Cards) ===== */
+.ind-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.ind-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 10px 28px -20px rgba(8, 8, 61, 0.32);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ind-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cyan);
+  box-shadow: 0 18px 38px -20px rgba(8, 185, 229, 0.38), 0 12px 26px -18px rgba(8, 8, 61, 0.32);
+}
+
+.ind-img {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.ind-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ind-card:hover .ind-img img {
+  transform: scale(1.06);
+}
+
+.ind-body {
+  padding: 1.55rem 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.ind-num {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--cyan);
+  margin-bottom: 0.45rem;
+}
+
+.ind-body h3 {
+  font-size: 1.18rem;
+  margin-bottom: 0.55rem;
+  transition: color 0.25s ease;
+}
+
+.ind-card:hover .ind-body h3 {
+  color: var(--blue);
+}
+
+.ind-body p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ===== 4. Industry Solution Approach (4 Steps) ===== */
+.ind-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.ind-step {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--navy);
+  border-radius: 10px;
+  padding: 1.8rem 1.5rem;
+  transition: transform 0.28s ease, border-top-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.ind-step:hover {
+  transform: translateY(-5px);
+  border-top-color: var(--cyan);
+  box-shadow: var(--shadow);
+}
+
+.ind-step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: var(--sky);
+  color: var(--navy);
+  font-weight: 800;
+  font-size: 1rem;
+  margin-bottom: 1.1rem;
+  border: 1px solid rgba(8, 185, 229, 0.35);
+  transition: background-color 0.28s ease, color 0.28s ease;
+}
+
+.ind-step:hover .ind-step-num {
+  background: var(--navy);
+  color: var(--cyan);
+}
+
+.ind-step h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.45rem;
+}
+
+.ind-step p {
+  font-size: 0.93rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ===== 5. Featured Solutions ===== */
+.feat-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.feat-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.55rem 1.45rem;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.feat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan);
+  box-shadow: var(--shadow);
+}
+
+.feat-icon {
+  flex: 0 0 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: var(--navy);
+  color: var(--cyan);
+  display: grid;
+  place-items: center;
+  transition: background-color 0.28s ease, color 0.28s ease;
+}
+
+.feat-card:hover .feat-icon {
+  background: var(--cyan);
+  color: var(--navy);
+}
+
+.feat-card h3 {
+  font-size: 1.08rem;
+  margin-bottom: 0.35rem;
+}
+
+.feat-card p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.feat-actions {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+/* ===== 6. Final Contact Section ===== */
+.ind-cta-copy {
+  max-width: 680px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .ind-intro {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .ind-grid,
+  .feat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ind-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .ind-grid,
+  .ind-steps,
+  .feat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ind-intro-tags {
+    gap: 0.5rem;
+  }
+
+  .ind-tag {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .ind-step,
+  .feat-card {
+    padding: 1.4rem 1.25rem;
+  }
+
+  .feat-actions .btn {
+    width: 100%;
+  }
+}
+

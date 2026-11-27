@@ -1,0 +1,322 @@
+/* ===== Solutions Page – Sonic Spectrum ===== */
+
+.section-light {
+  background: #f5f7fb;
+}
+
+/* ===== 2. Solutions Introduction ===== */
+.solutions-intro-sec {
+  padding: 4.5rem 0;
+}
+
+.solutions-intro-box {
+  max-width: 820px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.solutions-intro-box h2 {
+  margin-top: 0.75rem;
+}
+
+.solutions-intro-box p {
+  font-size: 1.08rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+/* ===== 3 & 4. Service Cards (9 Services) ===== */
+.sol-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.sol-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 10px 28px -20px rgba(8, 8, 61, 0.35);
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.32s ease,
+    box-shadow 0.32s ease;
+}
+
+.sol-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--cyan);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sol-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cyan);
+  box-shadow: 0 20px 40px -20px rgba(8, 185, 229, 0.42), 0 12px 28px -18px rgba(8, 8, 61, 0.35);
+}
+
+.sol-card:hover::after {
+  transform: scaleX(1);
+}
+
+.sol-img {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.sol-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sol-card:hover .sol-img img {
+  transform: scale(1.07);
+}
+
+.sol-body {
+  padding: 1.55rem 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.sol-body h3 {
+  font-size: 1.18rem;
+  margin-bottom: 0.55rem;
+  transition: color 0.28s ease;
+}
+
+.sol-card:hover .sol-body h3 {
+  color: var(--cyan);
+}
+
+.sol-body p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ===== 5. Solutions Approach (4-Step Horizontal Process) ===== */
+.approach-steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  position: relative;
+}
+
+.approach-steps::before {
+  content: "";
+  position: absolute;
+  top: 44px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(8, 185, 229, 0.2), rgba(8, 185, 229, 0.75), rgba(8, 185, 229, 0.2));
+  z-index: 0;
+}
+
+.approach-step {
+  position: relative;
+  z-index: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.75rem 1.45rem;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.approach-step:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+  box-shadow: var(--shadow);
+}
+
+.step-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background: var(--navy);
+  color: var(--cyan);
+  font-weight: 800;
+  font-size: 1.05rem;
+  margin-bottom: 1.15rem;
+  border: 1px solid rgba(8, 185, 229, 0.45);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.approach-step:hover .step-badge {
+  background: var(--cyan);
+  color: var(--navy);
+}
+
+.approach-step h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.approach-step p {
+  font-size: 0.93rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ===== 6. Residential & Commercial Solutions ===== */
+.env-stack {
+  display: grid;
+  gap: 2.25rem;
+}
+
+.env-panel {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px -22px rgba(8, 8, 61, 0.3);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.env-panel:hover {
+  border-color: rgba(8, 185, 229, 0.55);
+  box-shadow: var(--shadow);
+}
+
+.env-panel-reverse .env-media {
+  order: 2;
+}
+
+.env-media {
+  min-height: 340px;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.env-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.env-panel:hover .env-media img {
+  transform: scale(1.04);
+}
+
+.env-content {
+  padding: 2.6rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.env-content h3 {
+  font-size: clamp(1.5rem, 2.4vw, 1.9rem);
+  margin: 0.7rem 0 0.75rem;
+}
+
+.env-content p {
+  color: var(--muted);
+  margin-bottom: 1.35rem;
+}
+
+.env-list {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.env-list li {
+  position: relative;
+  padding-left: 1.65rem;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.env-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--cyan);
+}
+
+/* ===== 7. Final CTA ===== */
+.sol-cta-copy {
+  max-width: 680px;
+}
+
+/* ===== Accessibility: Reduced Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .solutions-hero-bg {
+    animation: none !important;
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .sol-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-steps::before {
+    display: none;
+  }
+
+  .env-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .env-panel-reverse .env-media {
+    order: 0;
+  }
+
+  .env-media {
+    min-height: 280px;
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 640px) {
+  .solutions-intro-sec {
+    padding: 3.4rem 0;
+  }
+
+  .sol-grid,
+  .approach-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .env-media {
+    min-height: 220px;
+  }
+
+  .env-content {
+    padding: 1.75rem 1.35rem;
+  }
+}
+
