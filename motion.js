@@ -37,7 +37,7 @@ if(sb&&d.querySelector('.hero')&&!d.querySelector('.marquee')){
   sb.parentNode.insertBefore(m,sb.nextSibling);
 }
 /* reveal */
-var SEL='.head,.card,.steps li,.why-item,.info-card,details.faq,.chip,.panel,.table-wrap,table.compare,.cta-inner,.about-img,.stats div,.split>*,.info-grid>*';
+var SEL='.head,.card,.steps li,.why-item,.info-card,details.faq,.chip,.panel,.table-wrap,table.compare,.cta-inner,.about-img,.stats div,.split>*,.info-grid>*,.ab-tile,.ab-step,.ab-w,.ab-stats>div,.ab-quote,.ab-person';
 var els=$(SEL).filter(function(e){return !e.closest('.hero')});
 els.forEach(function(e){
   var sib=e.parentNode?Array.prototype.indexOf.call(e.parentNode.children,e):0;
@@ -51,7 +51,7 @@ if('IntersectionObserver' in w&&!reduce){
   els.forEach(function(e){io.observe(e)});
 }else els.forEach(show);
 /* counters */
-$('.stats strong').forEach(function(s){
+$('.stats strong,.ab-stats strong').forEach(function(s){
   var t=s.textContent.trim(),m=t.match(/^(\d+)(.*)$/);if(!m)return;
   var n=parseInt(m[1],10),suf=m[2];s.textContent='0'+suf;
   function run(){
